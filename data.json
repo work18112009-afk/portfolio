@@ -1,0 +1,42 @@
+{
+  "settings": {
+    "brandName": "Portfolio",
+    "primaryColor": "#00abf0",
+    "accentPink": "#e11d48",
+    "bgColor": "#081b29",
+    "cardColor": "#0b2234",
+    "textColor": "#ededed",
+    "showEditor": false
+  },
+  "profile": {
+    "name": "Md amir ",
+    "role": "Thumbnail Designer",
+    "photo": "photo.jpg",
+    "bio": "আমি একজন প্রফেশনাল থাম্বনেইল ডিজাইনার। হাই-CTR এবং আকর্ষণীয় ইউটিউব থাম্বনেইল তৈরি করি যা ভিডিওর ভিউ বাড়াতে সাহায্য করে।",
+    "age": "18",
+    "address": "Sagar dighi, murshidabad, West Bangal,742237",
+    "phone": "+91 9239882589",
+    "email": "kind742237@gmail.com",
+    "instagram": "https://instagram.com/",
+    "youtube": "https://youtube.com/",
+    "whatsapp": "https://wa.me/"
+  },
+  "stats": [
+    {
+      "num": "2+",
+      "label": "Years of Experience"
+    },
+    {
+      "num": "150+",
+      "label": "Thumbnails Designed"
+    },
+    {
+      "num": "5+",
+      "label": "Design Tools"
+    },
+    {
+      "num": "50+",
+      "label": "Satisfied Clients"
+    }
+  ]
+}
